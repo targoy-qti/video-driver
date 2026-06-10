@@ -1,7 +1,6 @@
-// SPDX-License-Identifier: BSD 3 Clause
-/*
- * Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
- */
+// Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.  
+// SPDX-License-Identifier: BSD-3-Clause-Clear
+
 #include <linux/types.h>
 #include "hfi_property.h"
 #include "hfi_buffer_iris2.h"
